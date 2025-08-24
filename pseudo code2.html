@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <style>
+        body{
+            font-family:  Arial, sans-serif;
+            background-color: darkcyan;
+            color: #00ebc4;
+            font-size: xx-large;
+        }
+
+        h1{
+            color: rgb(234, 62, 91);
+        }
+
+        a{
+            color: darkkhaki;
+            text-decoration: wavy;
+        }
+        a:hover{
+            color: #f6ff00;
+        }
+        ul >li{
+            font-weight: bold;
+        }
+
+        h1+p{
+            background-color: darkseagreen;
+            padding: 10px;
+            border-radius: 5px;
+
+        }
+        ul li:hover{
+            color: silver;
+        }
+        ul li:nth-child(3){
+            background-color: rgba(0, 255, 255, 0.75);
+
+        }
+        p:not(:first-of-type){
+            text-decoration: underline;
+
+        }
+        ul li::before{
+            content:url(rocket1.svg) ;
+            
+        }
+        a::after{
+            content:url(rocket1.svg) ;
+        }
+        p::first-letter{
+            font-size: 200%;
+            color: rgb(255, 176, 107);
+        }
+    </style>
+</head>
+<body>
+    <body>
+        A A rocket is a vehicle that uses jet propulsion to accelerate without using any surrounding air. <br> A rocket engine produces thrust by reaction to exhaust <br>expelled at high speed. Rocket engines work entirely from propellant carried within the vehicle; therefore a rocket can fly in the vacuum of space.
+    </body>
+
+    <ul>
+        <li>rocket science club</li>
+        <li>tele club</li>
+        <li>gravy club</li>
+    </ul>
+</body>
+</html>
